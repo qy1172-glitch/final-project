@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Through My Lens | Emma Yu Photography</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <!-- ChatGPT drafted the shared navigation, page markup, captions and copy from Emma's supplied media. -->
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">Emma Yu</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">About</a>
+      <button type="button" id="theme" aria-label="Dark mode" aria-pressed="false" hidden>◐</button>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div>
+        <p class="label">New York &amp; beyond</p>
+        <h1>Through<br><em>My Lens</em></h1>
+        <p>I'm Emma, a student in New York. I photograph the city on foot and take my camera along whenever I travel.</p>
+        <a class="go" href="gallery.html">View gallery &nbsp; →</a>
+      </div>
+      <div>
+        <div id="slides" aria-live="polite">
+          <figure>
+            <img src="images/8030.jpg" srcset="images/8030.jpg 1x, images/8030@2x.jpg 2x" width="768" height="576" alt="Lower Manhattan in gold above a soccer field framed by branches">
+            <figcaption>01 / 04 &nbsp; &nbsp; Last light</figcaption>
+          </figure>
+          <figure hidden>
+            <img src="images/6551.jpg" srcset="images/6551.jpg 1x, images/6551@2x.jpg 2x" width="768" height="576" alt="Swimmers beside a white catamaran with a red canopy">
+            <figcaption>02 / 04 &nbsp; &nbsp; Water level</figcaption>
+          </figure>
+          <figure hidden>
+            <img src="images/8319.jpg" srcset="images/8319.jpg 1x, images/8319@2x.jpg 2x" width="768" height="576" alt="People on the shore below the Brooklyn Bridge and the blue Manhattan skyline">
+            <figcaption>03 / 04 &nbsp; &nbsp; Blue hour</figcaption>
+          </figure>
+          <figure hidden>
+            <img src="images/3878.jpg" srcset="images/3878.jpg 1x, images/3878@2x.jpg 2x" width="768" height="576" alt="Suspension cables crossing the windows of Lower Manhattan at dusk">
+            <figcaption>04 / 04 &nbsp; &nbsp; Cable lines</figcaption>
+          </figure>
+        </div>
+        <div class="arrows" hidden>
+          <button type="button" id="back" aria-label="Previous photograph">←</button>
+          <button type="button" id="next" aria-label="Next photograph">→</button>
+        </div>
+      </div>
+    </section>
+    <section class="selected">
+      <h2>Selected work</h2>
+      <div class="grid">
+        <a href="gallery.html?category=Cityscapes">
+          <img src="images/9185.jpg" srcset="images/9185.jpg 1x, images/9185@2x.jpg 2x" width="576" height="768" alt="Lights on the Golden Gate Bridge disappearing into blue fog">
+          Cityscapes →
+        </a>
+        <a href="gallery.html?category=Nature">
+          <img src="images/4566.jpg" srcset="images/4566.jpg 1x, images/4566@2x.jpg 2x" width="576" height="768" alt="A slice of blue sky between curved purple and orange sandstone walls">
+          Nature →
+        </a>
+        <a href="gallery.html?category=Ocean">
+          <img src="images/6107.jpg" srcset="images/6107.jpg 1x, images/6107@2x.jpg 2x" width="576" height="768" alt="An orange sun above open water framed by a boat window">
+          Ocean →
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Emma Yu</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

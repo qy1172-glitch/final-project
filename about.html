@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Emma Yu Photography</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <!-- ChatGPT drafted the shared navigation, page markup, captions and copy from Emma's supplied media. -->
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">Emma Yu</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html" aria-current="page">About</a>
+      <button type="button" id="theme" aria-label="Dark mode" aria-pressed="false" hidden>◐</button>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="bio">
+      <img src="images/6800.jpg" srcset="images/6800.jpg 1x, images/6800@2x.jpg 2x" width="576" height="768" alt="Emma Yu holding pink and white flowers in the sunshine">
+      <div>
+        <p class="label">Behind the camera</p>
+        <h1>Emma <em>Yu</em></h1>
+        <p>I study at New York University. When I walk down to the water, I like to stay until the windows across the river start to light up.</p>
+        <p>My favorite detail in the sunset photograph on the home page is the soccer field. You can barely see the players under all those towers. They make the view feel like a neighborhood.</p>
+        <a class="go" href="#film">Watch the short film ↓</a>
+      </div>
+    </section>
+    <section id="film" class="selected">
+      <h2>On the East River</h2>
+      <video controls playsinline preload="metadata" width="910" height="512">
+        <source src="media/film.mp4" type="video/mp4">
+        <track kind="captions" src="media/river.vtt" srclang="en" label="English">
+        <a href="media/film.mp4">Download the video</a>
+      </video>
+      <p>At dusk, the camera follows the Brooklyn Bridge toward Lower Manhattan. A boat passes in front of the skyline. You can hear a motor, people talking nearby and a brief laugh.</p>
+      <a href="gallery.html?category=Cityscapes">See more city photographs →</a>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Emma Yu</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Emma Yu Photography</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <!-- ChatGPT drafted the shared navigation, page markup, captions and copy from Emma's supplied media. -->
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">Emma Yu</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="about.html">About</a>
+      <button type="button" id="theme" aria-label="Dark mode" aria-pressed="false" hidden>◐</button>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Photo <em>gallery</em></h1>
+    <p>Choose a subject or open a photograph to see the full frame.</p>
+    <div id="filters" hidden>
+      <button type="button" aria-pressed="true">All</button>
+      <button type="button" aria-pressed="false">Cityscapes</button>
+      <button type="button" aria-pressed="false">Nature</button>
+      <button type="button" aria-pressed="false">Ocean</button>
+      <button type="button" aria-pressed="false">Sunsets</button>
+    </div>
+    <a class="skip" href="#end">Skip photographs</a>
+    <p class="label" id="count" role="status">16 photographs</p>
+    <div class="grid">
+      <figure data-tags="Cityscapes Sunsets">
+        <a href="images/8030@2x.jpg" aria-label="Enlarge Last light"><img src="images/8030.jpg" srcset="images/8030.jpg 1x, images/8030@2x.jpg 2x" width="768" height="576" alt="Lower Manhattan in gold above a soccer field framed by branches"></a>
+        <figcaption>Last light</figcaption>
+      </figure>
+      <figure data-tags="Nature">
+        <a href="images/4566@2x.jpg" aria-label="Enlarge An opening"><img src="images/4566.jpg" srcset="images/4566.jpg 1x, images/4566@2x.jpg 2x" width="576" height="768" alt="A slice of blue sky between curved purple and orange sandstone walls"></a>
+        <figcaption>An opening</figcaption>
+      </figure>
+      <figure data-tags="Cityscapes">
+        <a href="images/9185@2x.jpg" aria-label="Enlarge Fog line"><img src="images/9185.jpg" srcset="images/9185.jpg 1x, images/9185@2x.jpg 2x" width="576" height="768" alt="Lights on the Golden Gate Bridge disappearing into blue fog"></a>
+        <figcaption>Fog line</figcaption>
+      </figure>
+      <figure data-tags="Sunsets">
+        <a href="images/8016@2x.jpg" aria-label="Enlarge Front row"><img src="images/8016.jpg" srcset="images/8016.jpg 1x, images/8016@2x.jpg 2x" width="576" height="768" alt="People sitting in low sunlight on tiered wooden seats beside the Hudson"></a>
+        <figcaption>Front row</figcaption>
+      </figure>
+      <figure data-tags="Ocean">
+        <a href="images/6551@2x.jpg" aria-label="Enlarge Water level"><img src="images/6551.jpg" srcset="images/6551.jpg 1x, images/6551@2x.jpg 2x" width="768" height="576" alt="Swimmers beside a white catamaran with a red canopy"></a>
+        <figcaption>Water level</figcaption>
+      </figure>
+      <figure data-tags="Nature">
+        <a href="images/9450@2x.jpg" aria-label="Enlarge Through the trees"><img src="images/9450.jpg" srcset="images/9450.jpg 1x, images/9450@2x.jpg 2x" width="576" height="768" alt="Golden sunlight filtering between dark tree trunks"></a>
+        <figcaption>Through the trees</figcaption>
+      </figure>
+      <figure data-tags="Cityscapes">
+        <a href="images/8319@2x.jpg" aria-label="Enlarge Blue hour"><img src="images/8319.jpg" srcset="images/8319.jpg 1x, images/8319@2x.jpg 2x" width="768" height="576" alt="People on the shore below the Brooklyn Bridge and the blue Manhattan skyline"></a>
+        <figcaption>Blue hour</figcaption>
+      </figure>
+      <figure data-tags="Ocean Sunsets">
+        <a href="images/6107@2x.jpg" aria-label="Enlarge A window west"><img src="images/6107.jpg" srcset="images/6107.jpg 1x, images/6107@2x.jpg 2x" width="576" height="768" alt="An orange sun above open water framed by a boat window"></a>
+        <figcaption>A window west</figcaption>
+      </figure>
+      <figure data-tags="Cityscapes">
+        <a href="images/4953@2x.jpg" aria-label="Enlarge Liberty"><img src="images/4953.jpg" srcset="images/4953.jpg 1x, images/4953@2x.jpg 2x" width="576" height="768" alt="The illuminated Statue of Liberty reflected in black water"></a>
+        <figcaption>Liberty</figcaption>
+      </figure>
+      <figure data-tags="Ocean">
+        <a href="images/3495@2x.jpg" aria-label="Enlarge At the dock"><img src="images/3495.jpg" srcset="images/3495.jpg 1x, images/3495@2x.jpg 2x" width="576" height="768" alt="A small motorboat tied beside a shaded dock in turquoise water"></a>
+        <figcaption>At the dock</figcaption>
+      </figure>
+      <figure data-tags="Cityscapes Sunsets">
+        <a href="images/8056@2x.jpg" aria-label="Enlarge Little Island"><img src="images/8056.jpg" srcset="images/8056.jpg 1x, images/8056@2x.jpg 2x" width="576" height="768" alt="Tulip-shaped concrete piers silhouetted against an orange horizon"></a>
+        <figcaption>Little Island</figcaption>
+      </figure>
+      <figure data-tags="Nature">
+        <a href="images/0113@2x.jpg" aria-label="Enlarge After dark"><img src="images/0113.jpg" srcset="images/0113.jpg 1x, images/0113@2x.jpg 2x" width="576" height="768" alt="Onlookers silhouetted against a bright volcanic glow and smoke"></a>
+        <figcaption>After dark</figcaption>
+      </figure>
+      <figure data-tags="Cityscapes">
+        <a href="images/3587@2x.jpg" aria-label="Enlarge Exchange Place"><img src="images/3587.jpg" srcset="images/3587.jpg 1x, images/3587@2x.jpg 2x" width="576" height="768" alt="A decorated Christmas tree between stone buildings in the Financial District"></a>
+        <figcaption>Exchange Place</figcaption>
+      </figure>
+      <figure data-tags="Cityscapes">
+        <a href="images/3878@2x.jpg" aria-label="Enlarge Cable lines"><img src="images/3878.jpg" srcset="images/3878.jpg 1x, images/3878@2x.jpg 2x" width="768" height="576" alt="Suspension cables crossing the windows of Lower Manhattan at dusk"></a>
+        <figcaption>Cable lines</figcaption>
+      </figure>
+      <figure data-tags="Cityscapes">
+        <a href="images/8053@2x.jpg" aria-label="Enlarge Above the path"><img src="images/8053.jpg" srcset="images/8053.jpg 1x, images/8053@2x.jpg 2x" width="576" height="768" alt="One World Trade Center rising above a winding park path"></a>
+        <figcaption>Above the path</figcaption>
+      </figure>
+      <figure data-tags="Cityscapes">
+        <a href="images/8517@2x.jpg" aria-label="Enlarge Night shift"><img src="images/8517.jpg" srcset="images/8517.jpg 1x, images/8517@2x.jpg 2x" width="576" height="768" alt="Orange lights outlining the angular rooftops of Manhattan towers"></a>
+        <figcaption>Night shift</figcaption>
+      </figure>
+    </div>
+    <dialog aria-label="Photo viewer">
+      <button type="button" id="close">Close ×</button>
+      <img src="images/8030.jpg" srcset="images/8030.jpg 1x, images/8030@2x.jpg 2x" width="768" height="576" alt="Lower Manhattan at sunset">
+      <div class="controls">
+        <button type="button" id="previous" aria-label="Previous photograph">←</button>
+        <p id="caption" aria-live="polite"></p>
+        <button type="button" id="forward" aria-label="Next photograph">→</button>
+      </div>
+    </dialog>
+  </main>
+  <footer id="end">
+    <p>© 2026 Emma Yu</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

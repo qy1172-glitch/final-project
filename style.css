@@ -1,0 +1,104 @@
+/* ChatGPT drafted the responsive grid, theme colors and focus styles for this portfolio. */
+@font-face {
+  font-family: "Portfolio Serif";
+  src: url("fonts/LiberationSerif-Italic.ttf") format("truetype");
+  font-style: italic;
+  font-display: swap;
+}
+:root {
+  --paper: #faf8f3;
+  --ink: #23241f;
+  --accent: #884631;
+  --rule: #c9c4ba;
+}
+body.dark {
+  --paper: #191a18;
+  --ink: #faf8f3;
+  --accent: #f5af91;
+  --rule: #736e65;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, sans-serif;
+  width: 89%;
+  max-width: 1280px;
+  margin: auto;
+}
+a:link { color: var(--ink); }
+a:visited { color: var(--ink); }
+a:hover, button:hover { color: var(--accent); }
+a:active, button:active { opacity: .75; }
+a { text-underline-offset: .32em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.skip { position: fixed; top: -6rem; background: var(--paper); }
+.skip:focus { top: 0; left: 0; padding: 1rem; z-index: 1; }
+header, nav, footer, .controls, .arrows, #filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+header { padding: 1.4rem 0; border-bottom: 1px solid var(--rule); gap: .6rem; }
+.brand { font: 2rem Georgia, serif; letter-spacing: -.05em; }
+nav { gap: clamp(.8rem, 3vw, 2.6rem); font-size: .94rem; }
+.brand, nav a, .grid a { text-decoration: none; }
+nav a[aria-current], nav a:hover, .grid a:hover { text-decoration: underline; }
+button {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font: inherit;
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+}
+#theme { font-size: 1.55rem; }
+main { margin: clamp(2rem, 5vw, 5rem) 0; }
+p { font: 1.06rem/1.65 Arial, sans-serif; max-width: 60ch; }
+h1, h2 { font: normal clamp(3rem, 6vw, 6rem)/1 Georgia, serif; letter-spacing: -.045em; margin: 0 0 1rem; }
+h2 { font-size: clamp(2rem, 3.4vw, 3.5rem); margin-bottom: 2rem; }
+em { font-family: "Portfolio Serif", Georgia, serif; color: var(--accent); }
+.label { font-size: .76rem; text-transform: uppercase; letter-spacing: .15em; color: var(--accent); font-weight: bold; }
+.hero h1 { font-size: clamp(4.5rem, 8vw, 7.8rem); line-height: .93; margin: .2em 0; }
+.hero p { max-width: 34ch; }
+.go { display: inline-block; padding: .7rem 0; font-weight: bold; }
+img, video { display: block; width: 100%; height: auto; }
+figure { margin: 0; }
+figcaption, .grid a { font: italic 1.2rem "Portfolio Serif", Georgia, serif; }
+figcaption { padding-top: .8rem; }
+.hero figcaption { padding-right: 5.6rem; }
+.arrows { justify-content: flex-end; margin-top: -2.28rem; font-size: 1.4rem; }
+.hero, .bio, .grid { display: grid; gap: 2rem; align-items: center; }
+.selected, footer { border-top: 1px solid var(--rule); padding-top: 2rem; margin-top: 4rem; }
+.grid img { aspect-ratio: 4 / 5; object-fit: cover; transition: opacity .2s; }
+.grid a:hover img { opacity: .83; }
+.grid a { display: block; }
+.selected img { margin-bottom: 1rem; }
+#filters { justify-content: flex-start; gap: .3rem; margin: 2rem 0 1rem; }
+#filters button { padding: .6em 1em; border: 1px solid var(--rule); }
+#filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+dialog { background: var(--paper); color: var(--ink); width: min(94%, 65rem); border: 0; }
+dialog::backdrop { background: #000c; }
+dialog img { height: 68vh; object-fit: contain; }
+#close { display: block; margin-left: auto; }
+.controls button { font-size: 1.5rem; }
+.controls p { margin: .5rem auto; font-size: .94rem; }
+footer { padding: 1rem 0; }
+footer p, footer a { font-size: .88rem; }
+@media (min-width: 48em) {
+  .hero { grid-template-columns: 2fr 3fr; gap: 5%; }
+  .bio { grid-template-columns: 2fr 3fr; gap: 8%; }
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #film { display: grid; grid-template-columns: 3fr 2fr; gap: 1rem 3rem; align-content: start; }
+  #film video { grid-column: 1; grid-row: 1 / 4; }
+  #film h2, #film p { margin: 0; }
+}
+@media (max-width: 26em) {
+  .brand { font-size: 1.65rem; }
+  nav { font-size: .86rem; gap: .65rem; }
+  .hero h1 { font-size: 4rem; }
+  .hero figcaption { font-size: 1rem; }
+}
